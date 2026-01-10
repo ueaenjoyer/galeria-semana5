@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imágenes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Galería de Imágenes</h1>
+        </header>
+        
+        <main>
+            <section class="controls">
+                <div class="input-group">
+                    <label for="imageUrl">URL de la imagen:</label>
+                    <input type="url" id="imageUrl" placeholder="https://ejemplo.com/imagen.jpg">
+                    <button id="addImage">Agregar Imagen</button>
+                </div>
+                <button id="deleteSelected" class="delete-btn" disabled>Eliminar Imagen Seleccionada</button>
+            </section>
+            
+            <section class="gallery" id="gallery">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://i.pinimg.com/736x/78/0e/2d/780e2d6b249de112eadde767f45bcb01.jpg" alt="Imagen predefinida 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.pinimg.com/736x/78/0e/2d/780e2d6b249de112eadde767f45bcb01.jpg" alt="Imagen predefinida 2">
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
